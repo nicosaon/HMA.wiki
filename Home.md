@@ -2,7 +2,7 @@ Welcome to the HMA wiki!
 
 
 
-###Curso "Herramientas matemáticas y estadísticas para el modelado en
+# Curso "Herramientas matemáticas y estadísticas para el modelado en
 agroecología (HMA)"
 
 # Cronograma

@@ -65,7 +65,7 @@ Una **solución** a un sistema de ecuaciones lineales es una lista de valores $s
 Hay varias formas de resolver un sistema de ecuaciones. 
 
 ## Sustitución 
-La sustitución es el concepto más sencillo de entender, pero se vuelve más ineficiente cuantas más ecuaciones hay.
+La sustitución es el concepto más sencillo de entender, pero se vuelve limitado a medida que aumenta el número de ecuaciones.
 
 $$\begin{align*}
 -5x_1 - x_2 + 2x_3 & = -19\\

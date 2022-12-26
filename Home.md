@@ -52,24 +52,26 @@ $$a_1x_1+\cdots+a_nx_n=b$$
 donde $b$ y $a_1,\ldots,a_n$ son números reales o complejos que normalmente se conocen de antemano.
 
 Un "sistema de ecuaciones lineales" es una colección de ecuaciones lineales que utilizan las mismas variables. Por ejemplo, las ecuaciones:
-$$\begin{align}&3x_1+5x_2=9\\&2x_3-9x_4=10\end{align}$$
+
+$$3x_1+5x_2=9$$
+$$2x_3-9x_4=10$$
 no son un sistema de ecuaciones lineales porque las dos ecuaciones no comparten ninguna variable, mientras que sumando la ecuación: 
 $$8x_2+2x_3=0$$
 hace que la colección sea un sistema de ecuaciones porque las variables se comparten entre las ecuaciones.
 
 Una **solución** a un sistema de ecuaciones lineales es una lista de valores $s_1,\ldots,s_n$ que se pueden intercambiar con las variables $x_1,\ldots,x_n$ tal que cada ecuación se vuelve verdadera. Un sistema de ecuaciones lineales puede tener exactamente una, infinitas soluciones o no tener solución.
 
-==Resolver sistemas de ecuaciones==
-Al resolver un sistema de ecuaciones, hay varias formas de resolverlo.
+## Resolver sistemas de ecuaciones
+Hay varias formas de resolver un sistema de ecuaciones. 
 
-=== Sustitución ===
+## Sustitución 
 La sustitución es el concepto más sencillo de entender, pero se vuelve más ineficiente cuantas más ecuaciones hay.
 
-<matemáticas>\begin{align}
+$$\begin{align*}
 -5x_1 - x_2 + 2x_3 & = -19\\
 3x_1 + 5x_2 - 3x_3 & = -7\\
 x_1 - 4x_2 + 3x_3 & = 18
-\end{align}</matemáticas>
+\end{align*}$$
 
 Adapte la primera ecuación para que una variable sea la función de las variables restantes.
 

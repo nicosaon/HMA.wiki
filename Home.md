@@ -1,13 +1,17 @@
-Welcome to the HMA wiki!
-
-
+¡Bienvenidos a la wiki del curso HMA!
 
 # Curso "Herramientas matemáticas y estadísticas para el modelado en agroecología (HMA)"
+
+*27 de Febrero al 4 de Marzo de 2023*   
+*El Bolsón, República Argentina*
+
+*Profesor*: Nicolás F. Seoane
 
 # Cronograma
 
 Día 1:
-Unidad 1: Matemática
+Unidad 1: [Matemática](#Matemática)
+
 Conocimientos correlativos necesarios: Sistemas de ecuaciones lineales. Funciones. Análisis de funciones (dominio, imagen, mínimos, máximos, puntos críticos y de inflexión). Derivadas. Integrales.
 Funciones. Función de varias variables. Derivadas parciales. Aproximaciones lineales. Series de Taylor.
 Álgebra lineal. Vectores. Matrices. Operaciones con vectores y matrices. Traza y determinante de una matriz. Inversa. Autovalores. Autovectores. Ecuaciones diferenciales. Ecuaciones de primer orden. Soluciones generales y aproximaciones. Método de Euler. Aplicaciones a modelos de crecimiento/decrecimiento y a la ecuación logística.
@@ -39,109 +43,111 @@ Día 6:
 Entrega de Trabajos Finales con modelos propios. Evaluación
 
 
+# Matemática 
 
+# Sistema de Ecuaciones Lineales
 
-Given the A '''linear equation''' is an [[equation]] with variables <math>x_1,\ldots,x_n</math> (commonly <math>x,y</math> with two variables and <math>x,y,z</math> with three) that can be written in the form
-:<math>a_1x_1+\cdots+a_nx_n=b</math>
-where <math>b</math> and <math>a_1,\ldots,a_n</math> are real or complex numbers which are usually known beforehand.
+Sea A una ecuación lineal con variables $x_1,\ldots,x_n$ (comúnmente $x,y$ con dos variables y $x,y,z$ con tres) que se puede escribir en la forma:
+$$a_1x_1+\cdots+a_nx_n=b$$
+donde $b$ y $a_1,\ldots,a_n$ son números reales o complejos que normalmente se conocen de antemano.
 
-A '''system of linear equations''' is a collection of linear equations using the same variables. For example, the equations
-:<math>\begin{align}&3x_1+5x_2=9\\&2x_3-9x_4=10\end{align}</math>
-are not a system of linear equations because the two equations do not share any variables, whereas adding the equation
-:<math>8x_2+2x_3=0</math>
-makes the collection a system of equation because variables are shared between equations.
+Un "sistema de ecuaciones lineales" es una colección de ecuaciones lineales que utilizan las mismas variables. Por ejemplo, las ecuaciones:
+$$\begin{align}&3x_1+5x_2=9\\&2x_3-9x_4=10\end{align}$$
+no son un sistema de ecuaciones lineales porque las dos ecuaciones no comparten ninguna variable, mientras que sumando la ecuación: 
+$$8x_2+2x_3=0$$
+hace que la colección sea un sistema de ecuaciones porque las variables se comparten entre las ecuaciones.
 
-A '''solution''' to a system of linear equations is a list of values <math>s_1,\ldots,s_n</math> that can be exchanged with the variables <math>x_1,\ldots,x_n</math> such that every equation becomes true. A system of linear equations may have no solution, exactly one solution, or infinitely many solutions.
+Una **solución** a un sistema de ecuaciones lineales es una lista de valores $s_1,\ldots,s_n$ que se pueden intercambiar con las variables $x_1,\ldots,x_n$ tal que cada ecuación se vuelve verdadera. Un sistema de ecuaciones lineales puede tener exactamente una, infinitas soluciones o no tener solución.
 
-==Solving systems of equations==
-When solving a system of equations, there are several ways to go about solving it.
+==Resolver sistemas de ecuaciones==
+Al resolver un sistema de ecuaciones, hay varias formas de resolverlo.
 
-=== Substitution ===
-Substitution is the most straightfoward concept to grasp, but it becomes more innefficient the more equations there are. 
+=== Sustitución ===
+La sustitución es el concepto más sencillo de entender, pero se vuelve más ineficiente cuantas más ecuaciones hay.
 
-<math>\begin{align}
+<matemáticas>\begin{align}
 -5x_1 - x_2 + 2x_3 & = -19\\
 3x_1 + 5x_2 - 3x_3 & = -7\\
 x_1 - 4x_2 + 3x_3 & = 18
-\end{align}</math>
+\end{align}</matemáticas>
 
-Adapt the first equation so one variable is the function of the remaining variables.
+Adapte la primera ecuación para que una variable sea la función de las variables restantes.
 
-<math>x_1 = -\frac{-19+x_2-2x_3}{5}</math>
+<matemáticas>x_1 = -\frac{-19+x_2-2x_3}{5}</matemáticas>
 
-Substitute the variable for its equivalent in the second equation.
+Sustituye la variable por su equivalente en la segunda ecuación.
 
-<math>3(-\frac{-19+x_2-2x_3}{5}) + 5x_2 - 3x_3 = -7</math>
+<matemáticas>3(-\frac{-19+x_2-2x_3}{5}) + 5x_2 - 3x_3 = -7</matemáticas>
 
-Adapt the equation to solve for <math>x_2</math>
+Adapta la ecuación para resolver <math>x_2</math>
 
-<math>x_2=\frac{9x_3-92}{22}</math>
+<matemáticas>x_2=\frac{9x_3-92}{22}</matemáticas>
 
-Substitute <math>x_1</math>in the last equation.
+Sustituye <math>x_1</math>en la última ecuación.
 
-<math>-\frac{-19+x_2-2x_3}{5} - 4x_2 + 3x_3 = 18</math>
+<matemáticas>-\frac{-19+x_2-2x_3}{5} - 4x_2 + 3x_3 = 18</matemáticas>
 
-Then plug in <math>x_2</math>in terms of <math>x_3</math>:
+Luego conecta <math>x_2</math>en términos de <math>x_3</math>:
 
-<math>-\frac{-19+\frac{9x_3-92}{22}-2x_3}{5}-4\cdot \frac{9x_3-92}{22}+3x_3=18</math>
+<matemáticas>-\frac{-19+\frac{9x_3-92}{22}-2x_3}{5}-4\cdot \frac{9x_3-92}{22}+3x_3=18</matemáticas>
 
-<math>x_3 = -2</math>
+<matemáticas>x_3 = -2</matemáticas>
 
-Solve <math>x_3</math>:
+Resuelve <matemáticas>x_3</matemáticas>:
 
-<math>x_2=\frac{9\left(-2\right)-92}{22}</math>
+<matemáticas>x_2=\frac{9\left(-2\right)-92}{22}</matemáticas>
 
-<math>x_2 = -5</math>
+<matemáticas>x_2 = -5</matemáticas>
 
-Solve <math>x_1</math>:
+Resuelve <matemáticas>x_1</matemáticas>:
 
-<math>x_1=-\frac{-19-5-2(-2)}{5}</math>
+<matemáticas>x_1=-\frac{-19-5-2(-2)}{5}</matemáticas>
 
-<math>x_1=4</math>
-<!--<math>\begin{align}
+<matemáticas>x_1=4</matemáticas>
+<!--<matemáticas>\begin{align}
 -3x_1 + 11x_2 - 16x_3 & = -96\\
 6x_1 - 15x_2 - 3x_3 & = -228\\
 -10x_1 + 9x_2 - 7x_3 & = 144
-\end{align}</math>-->
+\end{align}</matemáticas>-->
 
-===Matrix Notation===
-For a given system of equations, each equation can be written as a row in a [[matrix]]. For a ''coefficient matrix'', each of the coefficients is written in aligned columns. For example, the system
-:<math>\begin{align}&2x_2-8x_3=8\\&x_1-2x_2+x_3=0\\&-4x_1+5x_2+9x_3=-9\end{align}</math>
-would be written as the coefficient matrix
-:<math>\begin{bmatrix}0&2&-8\\1&-2&3\\-4&5&9\end{bmatrix}</math>
+===Notación matricial===
+Para un sistema dado de ecuaciones, cada ecuación se puede escribir como una fila en una [[matriz]]. Para una "matriz de coeficientes", cada uno de los coeficientes se escribe en columnas alineadas. Por ejemplo, el sistema
+:<matemáticas>\begin{align}&2x_2-8x_3=8\\&x_1-2x_2+x_3=0\\&-4x_1+5x_2+9x_3=-9\end{align}</matemáticas>
+se escribiría como la matriz de coeficientes
+:<matemáticas>\begin{bmatrix}0&2&-8\\1&-2&3\\-4&5&9\end{bmatrix}</math>
 
-An ''augmented matrix'' shows the coefficient matrix with an additional column for the values of <math>b</math> . The augmented matrix for the above system is
-:<math>\begin{bmatrix}0&2&-8&8\\1&-2&1&0\\-4&5&9&-9\end{bmatrix}</math>
+Una ''matriz aumentada'' muestra la matriz de coeficientes con una columna adicional para los valores de <math>b</math> . La matriz aumentada para el sistema anterior es
+:<matemáticas>\begin{bmatrix}0&2&-8&8\\1&-2&1&0\\-4&5&9&-9\end{bmatrix}</math>
 
-The goal of solving by a matrix is to produce a matrix of the form
-:<math>\begin{bmatrix}
+El objetivo de resolver por una matriz es producir una matriz de la forma
+:<matemáticas>\begin{bmatrix}
 1&0&\cdots&0&s_1\\0&1&\cdots&0&s_2\\
 \vdots&\vdots&\ddots&\vdots&\vdots\\
-0&0&\cdots&1&s_n\end{bmatrix}</math>
-so that each variable is paired with a solution value. This is known as [[reduced row-echelon form]]. The matrix can be put into this form by the use of ''elementary row operations''. Matrices are said to be ''row-equivalent'' if one matrix may be transformed into the other using only elementary row operations. The three elementary row operations are:
-*Replacement - replacing one row by a sum of itself and a multiple of another row.
-*Interchange - exchange two rows
-*Scaling - multiply a row by a non-zero constant.
+0&0&\cdots&1&s_n\end{bmatriz}</math>
+de modo que cada variable esté emparejada con un valor de solución. Esto se conoce como [[forma escalonada reducida]]. La matriz se puede poner en esta forma mediante el uso de ''operaciones elementales de fila''. Se dice que las matrices son "equivalentes a filas" si una matriz puede transformarse en la otra usando solo operaciones elementales de filas. Las tres operaciones elementales de fila son:
+*Reemplazo: reemplazar una fila por una suma de sí misma y un múltiplo de otra fila.
+* Intercambio - intercambio de dos filas
+* Escalado: multiplica una fila por una constante distinta de cero.
 
-The standard way, also known as the [[Gauss-Jordon Elimination|Gauss-Jordon Elimination Method]], of solving using row operations is to work from left to right and attempt to make the value in the appropriate row (for example, the first row in the first column) equal to 1, then bring all the other values to 0. This has the advantage of never undoing work previously done. To solve the augmented matrix:
-:<math>\begin{bmatrix}0&2&-8&8\\1&-2&1&0\\-4&5&9&-9\end{bmatrix}</math>
+La forma estándar, también conocida como [[Eliminación de Gauss-Jordon|Método de eliminación de Gauss-Jordon]], de resolver usando operaciones de fila es trabajar de izquierda a derecha e intentar hacer el valor en la fila apropiada (por ejemplo, el primera fila en la primera columna) igual a 1, luego lleva todos los demás valores a 0. Esto tiene la ventaja de que nunca se deshace el trabajo realizado anteriormente. Para resolver la matriz aumentada:
+:<matemáticas>\begin{bmatrix}0&2&-8&8\\1&-2&1&0\\-4&5&9&-9\end{bmatrix}</math>
 
-Interchange the first and second rows to get 1 in <math>A_{1,1}</math>
-:<math>\begin{bmatrix}1&-2&1&0\\0&2&-8&8\\-4&5&9&-9\end{bmatrix}</math>
-Replace <math>R_3</math> with <math>R_3+4R_1</math>
-:<math>\begin{bmatrix}1&-2&1&0\\0&2&-8&8\\0&-3&13&-9\end{bmatrix}</math>
-Scale <math>R_2</math> by <math>\frac12</math>
-:<math>\begin{bmatrix}1&-2&1&0\\0&1&-4&4\\0&-3&13&-9\end{bmatrix}</math>
-Replace <math>R_1</math> with <math>R_1+2R_2</math>
-:<math>\begin{bmatrix}1&0&-7&8\\0&1&-4&4\\0&-3&13&-9\end{bmatrix}</math>
-Replace <math>R_3</math> with <math>R_3+3R_2</math>
-:<math>\begin{bmatrix}1&0&-7&8\\0&1&-4&4\\0&0&1&3\end{bmatrix}</math>
-Replace <math>R_1</math> with <math>R_1+7R_3</math>
-:<math>\begin{bmatrix}1&0&0&29\\0&1&-4&4\\0&0&1&3\end{bmatrix}</math>
-Replace <math>R_2</math> with <math>R_2+4R_3</math>
-:<math>\begin{bmatrix}1&0&0&29\\0&1&0&16\\0&0&1&3\end{bmatrix}</math>
-Thus, the solution to the system is (29, 16, 3).
+Intercambie la primera y la segunda fila para obtener 1 en <math>A_{1,1}</math>
+:<matemáticas>\begin{bmatrix}1&-2&1&0\\0&2&-8&8\\-4&5&9&-9\end{bmatrix}</math>
+Reemplace <math>R_3</math> con <math>R_3+4R_1</math>
+:<matemáticas>\begin{bmatrix}1&-2&1&0\\0&2&-8&8\\0&-3&13&-9\end{bmatrix}</math>
+Escala <math>R_2</math> por <math>\frac12</math>
+:<matemáticas>\begin{bmatrix}1&-2&1&0\\0&1&-4&4\\0&-3&13&-9\end{bmatrix}</math>
+Reemplace <math>R_1</math> con <math>R_1+2R_2</math>
+:<matemáticas>\begin{bmatrix}1&0&-7&8\\0&1&-4&4\\0&-3&13&-9\end{bmatrix}</math>
+Reemplace <math>R_3</math> con <math>R_3+3R_2</math>
+:<matemáticas>\begin{bmatrix}1&0&-7&8\\0&1&-4&4\\0&0&1&3\end{bmatrix}</math>
+Reemplace <math>R_1</math> con <math>R_1+7R_3</math>
+:<matemáticas>\begin{bmatriz}1&0&0&29\\0&1&-
+4&4\\0&0&1&3\end{bmatriz}</math>
+Reemplace <math>R_2</math> con <math>R_2+4R_3</math>
+:<matemáticas>\begin{bmatrix}1&0&0&29\\0&1&0&16\\0&0&1&3\end{bmatrix}</math>
+Por tanto, la solución del sistema es (29, 16, 3).
 
-Another way is Cramer's rule, which states that in a system of linear equations, x<sub>n</sub> = D<sub>xn</sub>/D, Where D is the determinant of the coefficient matrix and D<sub>xn</sub> is the coefficient determinant with the coefficients of x<sub>n</sub> replaced with the constants on the right of the equations. However, this only works in a square matrix, and each equation must be in the form ax<sub>1</sub>+ax<sub>2</sub>+...=C.
-[[Category:Linear algebra]]
-
+Otra forma es la regla de Cramer, que establece que en un sistema de ecuaciones lineales, x<sub>n</sub> = D<sub>xn</sub>/D, donde D es el determinante de la matriz de coeficientes y D< sub>xn</sub> es el coeficiente determinante con los coeficientes de x<sub>n</sub> reemplazados con las constantes a la derecha de las ecuaciones. Sin embargo, esto solo funciona en una matriz cuadrada, y cada ecuación debe tener la forma ax<sub>1</sub>+ax<sub>2</sub>+...=C.
+[[Categoría:Álgebra lineal]]

@@ -73,19 +73,20 @@ $$\begin{align*}
 x_1 - 4x_2 + 3x_3 & = 18
 \end{align*}$$
 
-Adapte la primera ecuación para que una variable sea la función de las variables restantes.
+Pasos para resolver un sistema de ecuaciones por sustitución: 
+Adaptar la primera ecuación para que una variable sea la función de las variables restantes.
 
-<matemáticas>x_1 = -\frac{-19+x_2-2x_3}{5}</matemáticas>
+$$x_1 = -\frac{-19+x_2-2x_3}{5}$$
 
-Sustituye la variable por su equivalente en la segunda ecuación.
+Sustituir la variable por su equivalente en la segunda ecuación.
 
-<matemáticas>3(-\frac{-19+x_2-2x_3}{5}) + 5x_2 - 3x_3 = -7</matemáticas>
+$$3(-\frac{-19+x_2-2x_3}{5}) + 5x_2 - 3x_3 = -7$$
 
-Adapta la ecuación para resolver <math>x_2</math>
+Adapta la ecuación para resolver $x_2$
 
-<matemáticas>x_2=\frac{9x_3-92}{22}</matemáticas>
+$$x_2=\frac{9x_3-92}{22}$$
 
-Sustituye <math>x_1</math>en la última ecuación.
+Sustituir $x_1$ en la última ecuación.
 
 <matemáticas>-\frac{-19+x_2-2x_3}{5} - 4x_2 + 3x_3 = 18</matemáticas>
 
